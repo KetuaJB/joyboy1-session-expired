@@ -10,6 +10,10 @@ A one-line expired-session notice, rewritten to hurt, for the make.fun bounty "Y
 
 Why it hurts: the loss is not an unsaved draft — it has a clock on it. Three hours holding a seat in line, gone to the person behind you, and the only reason is that they remembered their password and you did not. The punchline lands on the final words, and the sting is your own memory failing you at the login screen.
 
+## About this entry
+
+The brief wants the line to hurt, and the hurt here is specific and timed: three hours, one seat, one password. It deliberately avoids the crowded "unsaved draft" angle the rest of the field leans on, and it keeps the formal shape of a system notice while the content turns personal — the machine is polite, the loss is yours.
+
 ## Run it
 
 ```sh
